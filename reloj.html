@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/estiloReloj.css">
+    <title>Document</title>
+</head>
+<body onload="comenzarReloj()">
+    <header>
+        <h2>probando con es6</h2>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="./index.html">Inicio</a></li>
+            <li><a href="./arrays.html">Arrays</a></li>
+            <li><a href="./objetos.html">Objetos</a></li>
+            <li><a href="./clases.html">Objetos de Clases</a></li>
+            <li><a href="./redireccionamiento.html">Redireccionamiento</a></li>
+            <li>Formularios</li>
+            <ul>
+                <li><a href="./textarea2.html">TextArea con AddEventListener</a></li>
+            </ul>
+            <li><a href="./claseFecha.html">Clase Fecha</a></li>
+            <li><a href="./temporizador.html">Temporizador</a></li>   
+            <li><a href="./sonido.html">Audio</a></li>   
+            <li><a href="./reloj.html">Reloj</a></li>   
+
+        </ul>
+    </nav>
+
+    <section>
+        <h3>RELOJ Y SONIDO</h3>
+        <input type="number" id="tiempoElegido">
+        <input type="button" value="COMENZAR" onclick="comenzarTiempo()"><br>
+
+        <h1 id="txtencendido">00:00:00</h1>
+
+        <audio id="audioCaballo">
+            <source src="./audio/caballo.mp3" type="audio/mpeg">
+            <p>El caballo no relincha</p>
+        </audio>
+    </section>
+
+    <footer>
+
+    </footer>
+    
+    <script src="./src/js/reloj.js"></script>    
+</body>
+</html>
